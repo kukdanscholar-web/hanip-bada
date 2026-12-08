@@ -1,0 +1,17 @@
+{
+  "name": "한입 바다",
+  "short_name": "한입 바다",
+  "description": "작은 물고기를 먹고 자라 바다의 왕이 되는 무한 성장 게임",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b3e7a",
+  "theme_color": "#0b3e7a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
